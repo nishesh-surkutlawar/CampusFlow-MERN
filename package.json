@@ -1,0 +1,12 @@
+{
+  "name": "campusflow-mern",
+  "version": "1.0.0",
+  "description": "Full-Stack Student Project, Skill & SQL/MERN Task Management Hub",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "author": "Nishesh Surkutlawar",
+  "license": "MIT"
+}
