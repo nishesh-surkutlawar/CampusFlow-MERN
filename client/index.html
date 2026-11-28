@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusFlow-MERN | Student Project & Skill Hub</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>CampusFlow-MERN</h1>
+      <p>Full-Stack Academic Project, Skill &amp; SQL Tracker — MIT ACSC, Alandi, Pune</p>
+    </div>
+    <span class="pill" id="api-status">Connecting...</span>
+  </header>
+
+  <main class="container">
+    <section class="stats" id="stats-grid"></section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Technical Skills Matrix</h2>
+        <div id="skills-list" class="stack-list"></div>
+      </div>
+
+      <div class="card">
+        <h2>Add Portfolio Project</h2>
+        <form id="project-form" class="form">
+          <input id="title" type="text" placeholder="Project title (e.g. AI Resume Analyzer)" required />
+          <input id="stack" type="text" placeholder="Tech stack (e.g. Python, React, SQL)" required />
+          <select id="priority">
+            <option value="High">High Priority</option>
+            <option value="Medium" selected>Medium Priority</option>
+            <option value="Low">Low Priority</option>
+          </select>
+          <button type="submit">Add Project</button>
+        </form>
+        <h3>Tracked Projects</h3>
+        <div id="projects-list" class="stack-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
